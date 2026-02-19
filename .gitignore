@@ -1,0 +1,10 @@
+# Logs
+*.log
+
+# Carpetas de entorno (en caso de usar herramientas de build)
+node_modules/
+dist/
+
+# Archivos de configuración personal
+.vscode/
+.env
